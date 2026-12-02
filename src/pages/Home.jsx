@@ -5,6 +5,7 @@ import TeamGallery from '../components/TeamGallery.jsx'
 import ProjectCarousel from '../components/ProjectCarousel.jsx'
 import Footer from '../components/Footer.jsx'
 import LogoCarousel from '../components/LogoCarousel.jsx'
+import RoleGears from '../components/RoleGears.jsx'
 import site from '../data/site.json'
 import projects from '../data/projects.json'
 
@@ -16,7 +17,7 @@ const navLinks = [
 ]
 
 export default function Home() {
-  const { hero, about, dataSources, team, trusted } = site
+  const { hero, about, role, dataSources, team, trusted } = site
 
   return (
     <div className="home">
@@ -55,11 +56,19 @@ export default function Home() {
         </div>
       </section>
 
+      {role && (
+        <section className="section" id="role">
+          <SectionHeading eyebrow={role.eyebrow} title={role.title} />
+          <p className="role__intro">{role.text}</p>
+          <RoleGears role={role} />
+        </section>
+      )}
+
       {dataSources && (
         <section className="section datasources-wrap" id="data">
+          <p className="eyebrow">{dataSources.eyebrow}</p>
           <div className="datasources">
             <div>
-              <p className="eyebrow eyebrow--light">{dataSources.eyebrow}</p>
               <h3>{dataSources.title}</h3>
             </div>
             <ul>

@@ -3,7 +3,7 @@
   "hero": {
     "eyebrow": "Portfolio",
     "titleLight": "",
-    "titleBold": "Space Data\nApplication for\ndownstream",
+    "titleBold": "Space Data\nApplication for\ndownstream market",
     "text": "We turn satellite data into decisions: geospatial analytics, GIS, remote sensing and data intelligence at the service of innovation.",
     "cta": "Get started",
     "image": "images/satellite_orbit.png",
@@ -34,6 +34,22 @@
         "title": "Data Intelligence",
         "text": "Dashboards and insights for operational decisions."
       }
+    ]
+  },
+  "role": {
+    "eyebrow": "Our role",
+    "title": "From space infrastructures to the downstream market",
+    "text": "Experience in the development of space infrastructures that we bring into the downstream sector.",
+    "top": [
+      "Support the",
+      "**Digitalization &**",
+      "**Innovation** of the",
+      "Space Sector"
+    ],
+    "bottom": [
+      "Help to exploit **Space**",
+      "**Technology** into",
+      "Downstream Segment"
     ]
   },
   "dataSources": {
